@@ -24,7 +24,7 @@ Whether it's a zero-internet tactile mobile instrument or a multi-provider AI wo
 ### <img src="https://api.iconify.design/ph/stack-duotone.svg?color=%23E5B869" width="26" /> Core Tech Stack
 - **Mobile & Web:** React Native (Expo), TypeScript (Strict Mode), React.js, Next.js, Tauri (Rust) + Vite.
 - **Graphics, Audio & Native:** React Native Skia, WebGL / GLSL Shaders, Procedural DSP & Web Audio API, Kotlin (Android Billing / Native Modules).
-- **Backend & Cloud:** Supabase (PostgreSQL, Auth, Edge Functions), Firebase, Local-First & Zero-Internet Storage.
+- **Backend & Cloud:** Neon (Serverless PostgreSQL), Better Auth, Supabase (PostgreSQL, Auth, Edge Functions), Firebase, Local-First & Zero-Internet Storage.
 - **Tooling & QA:** GitHub Actions, CircleCI, Vercel, Netlify, Node Test Runner / Jest, Maestro (E2E Mobile Testing).
 - **Scale & Monetization:** i18next / Intlayer (25+ Languages), Google Play Billing, RevenueCat, Lemon Squeezy.
 
