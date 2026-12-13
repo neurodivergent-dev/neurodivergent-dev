@@ -9,6 +9,7 @@
 
 [![MetaFrame Labs](https://img.shields.io/badge/MetaFrame_Labs-F2501A?style=for-the-badge&logo=terminal&logoColor=white)](https://www.metaframelabs.space)
 [![Google Play](https://img.shields.io/badge/Google_Play-white?style=for-the-badge&logo=google-play&logoColor=%234285F4)](https://play.google.com/store/apps/dev?id=5145471264212833611)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MetaFrameLabs)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/neurodivergent-dev)
 [![ProtonMail](https://img.shields.io/badge/ProtonMail-6d4e87?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:melihcandemir@protonmail.com)
 
