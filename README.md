@@ -57,7 +57,7 @@ I specialize in building complex, autonomous systems:
 *   **[Mindbook Lite](https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook.free)** `Minimal Notes` — Lightweight, fast, distraction-free Markdown notes companion.
 
 ### <img src="https://api.iconify.design/ph/terminal-window-duotone.svg?color=%23FF5C1A" width="26" /> Open Source & Dev Tools
-*   **[RetroDeck OS](https://github.com/neurodivergent-dev/retrodeck-arcade)** — **Pocket Console & 17-app Nokia 3310 Firmware OS with real-time piezo WAV synthesis, 9-provider OS-controlling AI, Live AI SMS/Contacts, WAP 1.1 Browser, SomaFM Radio, 100 Themes, and an on-device Game Studio.**
+*   **[RetroDeck OS](https://github.com/neurodivergent-dev/retrodeck-arcade)** — **Pocket Console & 17-app 3310 Firmware OS with real-time piezo WAV synthesis, 9-provider OS-controlling AI, Live AI SMS/Contacts, WAP 1.1 Browser, SomaFM Radio, 100 Themes, and an on-device Game Studio.**
 *   **[i18next-local-inference](https://github.com/neurodivergent-dev/i18next-local-inference)** — **Autonomous Application Translation Automation with Local Ollama Model Inferences.**
 
 ---
