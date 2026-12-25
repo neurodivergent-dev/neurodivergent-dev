@@ -13,6 +13,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/neurodivergent-dev)
 [![ProtonMail](https://img.shields.io/badge/ProtonMail-6d4e87?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:melihcandemir@protonmail.com)
 
+<br /><br />
+
+<img src="images/studio-telemetry.svg" alt="MetaFrame Labs Studio Telemetry" width="100%" />
+
 </div>
 
 ---
