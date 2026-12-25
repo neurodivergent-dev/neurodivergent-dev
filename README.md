@@ -45,119 +45,81 @@ I specialize in building complex, autonomous systems:
 
 ### <img src="https://api.iconify.design/ph/device-mobile-duotone.svg?color=%23FF5C1A" width="24" /> Featured Production Apps (Google Play)
 
-<sub><strong>HARDWARE-STYLED UTILITIES &amp; OFFLINE INSTRUMENTS</strong></sub>
+<sub><strong>FLAGSHIP HARDWARE &amp; AI CARTRIDGES</strong></sub>
 
-<table>
-  <tr>
-    <td align="center" width="210">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketchord">
-        <img src="images/apps/PocketChord.png" width="76" height="76" alt="Pocket Chord" /><br />
-        <strong>Pocket Chord</strong>
-      </a><br />
-      <sub>12-String Chord Instrument</sub>
-    </td>
-    <td align="center" width="210">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketsynth">
-        <img src="images/apps/PocketSynthizer.png" width="76" height="76" alt="Pocket Synthesizer" /><br />
-        <strong>Pocket Synthesizer</strong>
-      </a><br />
-      <sub>Offline Polyphonic Synth</sub>
-    </td>
-    <td align="center" width="210">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.blackbox">
-        <img src="images/apps/BlackBox.png" width="76" height="76" alt="Black Box" /><br />
-        <strong>Black Box</strong>
-      </a><br />
-      <sub>Offline Notification Archive</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="210">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.upscore">
-        <img src="images/apps/UPSControl.png" width="76" height="76" alt="UPS Control" /><br />
-        <strong>UPS Control</strong>
-      </a><br />
-      <sub>Power Monitor &amp; AI Telemetry</sub>
-    </td>
-    <td align="center" width="210">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.retrodeck">
-        <img src="images/apps/RetroDeck.png" width="76" height="76" alt="RetroDeck OS" /><br />
-        <strong>RetroDeck OS</strong>
-      </a><br />
-      <sub>Retro Console &amp; Firmware OS</sub>
-    </td>
-    <td align="center" width="210">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck">
-        <img src="images/apps/CyberDeck.png" width="76" height="76" alt="CyberDeck OS" /><br />
-        <strong>CyberDeck OS</strong>
-      </a><br />
-      <sub>AI Android Launcher</sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketchord"><img src="images/cards/mf-13-pocket-chord.svg" width="49%" alt="Pocket Chord MF-13" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketsynth"><img src="images/cards/mf-12-pocket-synth.svg" width="49%" alt="Pocket Synthesizer MF-12" /></a>
+  <br />
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.mindhouse"><img src="images/cards/mh-01-mindhouse.svg" width="49%" alt="Mindhouse MH-01" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.blackbox"><img src="images/cards/mf-11-black-box.svg" width="49%" alt="Black Box MF-11" /></a>
+  <br />
+  <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.focustabs"><img src="images/cards/ft-01-focustabs.svg" width="49%" alt="FocusTabs FT-01" /></a>
+</p>
 
 <br />
 
-<sub><strong>AI PLATFORMS, PRODUCTIVITY &amp; COGNITION</strong></sub>
+<sub><strong>MORE FROM METAFRAME LABS</strong></sub>
 
 <table>
   <tr>
-    <td align="center" width="170">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.mindhouse">
-        <img src="images/apps/Mindhouse.png" width="76" height="76" alt="Mindhouse" /><br />
-        <strong>Mindhouse</strong>
+    <td align="center" width="160">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.upscore">
+        <img src="images/apps/UPSControl.png" width="58" height="58" alt="UPS Control" /><br />
+        <strong>UPS Control</strong>
       </a><br />
-      <sub>AI Learning Coach</sub>
+      <sub>Power Telemetry</sub>
     </td>
-    <td align="center" width="170">
-      <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.focustabs">
-        <img src="images/apps/FocusTabs.png" width="76" height="76" alt="FocusTabs" /><br />
-        <strong>FocusTabs</strong>
+    <td align="center" width="160">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.retrodeck">
+        <img src="images/apps/RetroDeck.png" width="58" height="58" alt="RetroDeck OS" /><br />
+        <strong>RetroDeck OS</strong>
       </a><br />
-      <sub>3-Step Deep Focus</sub>
+      <sub>Retro Firmware OS</sub>
     </td>
-    <td align="center" width="170">
+    <td align="center" width="160">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck">
+        <img src="images/apps/CyberDeck.png" width="58" height="58" alt="CyberDeck OS" /><br />
+        <strong>CyberDeck OS</strong>
+      </a><br />
+      <sub>AI Launcher</sub>
+    </td>
+    <td align="center" width="160">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.metabox">
-        <img src="images/apps/MetaBox.png" width="76" height="76" alt="Meta Box" /><br />
+        <img src="images/apps/MetaBox.png" width="58" height="58" alt="Meta Box" /><br />
         <strong>Meta Box</strong>
       </a><br />
       <sub>AI App Builder</sub>
     </td>
-    <td align="center" width="170">
+  </tr>
+  <tr>
+    <td align="center" width="160">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.neurodivergence">
-        <img src="images/apps/Neurodivergence.png" width="76" height="76" alt="Neurodivergence" /><br />
+        <img src="images/apps/Neurodivergence.png" width="58" height="58" alt="Neurodivergence" /><br />
         <strong>Neurodivergence</strong>
       </a><br />
       <sub>Consciousness</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="170">
+    <td align="center" width="160">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.divergentai">
-        <img src="images/apps/Divergentai.png" width="76" height="76" alt="Divergent AI" /><br />
+        <img src="images/apps/Divergentai.png" width="58" height="58" alt="Divergent AI" /><br />
         <strong>Divergent AI</strong>
       </a><br />
-      <sub>Non-Linear Thinking</sub>
+      <sub>Non-Linear AI</sub>
     </td>
-    <td align="center" width="170">
+    <td align="center" width="160">
       <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook">
-        <img src="images/apps/MindbookPro.png" width="76" height="76" alt="Mindbook Pro" /><br />
+        <img src="images/apps/MindbookPro.png" width="58" height="58" alt="Mindbook Pro" /><br />
         <strong>Mindbook Pro</strong>
       </a><br />
       <sub>Markdown &amp; AI</sub>
     </td>
-    <td align="center" width="170">
+    <td align="center" width="160">
       <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook.free">
-        <img src="images/apps/Mindbook-Lite.png" width="76" height="76" alt="Mindbook Lite" /><br />
+        <img src="images/apps/Mindbook-Lite.png" width="58" height="58" alt="Mindbook Lite" /><br />
         <strong>Mindbook Lite</strong>
       </a><br />
       <sub>Minimal Notes</sub>
-    </td>
-    <td align="center" width="170">
-      <a href="https://play.google.com/store/apps/dev?id=5145471264212833611">
-        <strong>All 13+ Apps →</strong>
-      </a><br />
-      <sub>Google Play Store</sub>
     </td>
   </tr>
 </table>

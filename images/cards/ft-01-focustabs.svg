@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 124" width="420" height="124" role="img" aria-label="FocusTabs — 3-Step Deep Focus">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191C24"/>
+      <stop offset="100%" stop-color="#0E1015"/>
+    </linearGradient>
+    <clipPath id="iconClip"><rect x="20" y="22" width="80" height="80" rx="18"/></clipPath>
+    <clipPath id="miniClip"><rect x="316" y="80" width="82" height="30" rx="6"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Mono', Consolas, ui-monospace, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.32} }
+      @keyframes wshift { from{transform:translateX(0)} to{transform:translateX(-40px)} }
+      @keyframes b1 { 0%,100%{transform:scaleY(0.35)} 50%{transform:scaleY(1)} }
+      @keyframes b2 { 0%,100%{transform:scaleY(0.9)}  50%{transform:scaleY(0.3)} }
+      @keyframes b3 { 0%,100%{transform:scaleY(0.5)}  50%{transform:scaleY(0.95)} }
+      @keyframes b4 { 0%,100%{transform:scaleY(0.85)} 50%{transform:scaleY(0.4)} }
+      .led { animation: pulse 1.9s ease-in-out infinite; }
+      .wmove { animation: wshift 1.8s linear infinite; }
+      .vu { transform-box: fill-box; transform-origin: bottom center; }
+      .vu1 { animation: b1 1.1s ease-in-out infinite; }
+      .vu2 { animation: b2 0.9s ease-in-out infinite; }
+      .vu3 { animation: b3 1.25s ease-in-out infinite; }
+      .vu4 { animation: b4 1.0s ease-in-out infinite; }
+      .d1 { animation: pulse 1.4s ease-in-out infinite; }
+      .d2 { animation: pulse 1.4s ease-in-out 0.35s infinite; }
+      .d3 { animation: pulse 1.4s ease-in-out 0.7s infinite; }
+    </style>
+  </defs>
+
+  <!-- Cartridge Chassis -->
+  <rect x="1" y="1" width="418" height="122" rx="18" fill="url(#bg)" stroke="#2A2F3D" stroke-width="1.5"/>
+  <rect x="2.5" y="2.5" width="415" height="119" rx="16.5" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+  <!-- Left Accent Tab Notch -->
+  <rect x="1" y="34" width="4" height="56" rx="2" fill="#FF5C1A"/>
+
+  <!-- App Icon in Recessed Frame -->
+  <rect x="18" y="20" width="84" height="84" rx="20" fill="#0B0D12" stroke="#2D3242" stroke-width="1.2"/>
+  <image href="data:image/png;base64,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" x="20" y="22" width="80" height="80" clip-path="url(#iconClip)" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Serial + Pulsing Status LED -->
+  <text x="118" y="32" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#FF5C1A">FT-01 // FOCUS</text>
+  <circle cx="394" cy="28" r="4.2" fill="#FF5C1A" class="led"/>
+
+  <!-- Title & Subtitle -->
+  <text x="118" y="59" class="sans" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#F5F6F8">FocusTabs</text>
+  <text x="118" y="79" class="sans" font-size="12.5" font-weight="500" fill="#9AA1B2">3-Step Deep Focus</text>
+
+  <!-- Bottom Spec Bar -->
+  <text x="118" y="101" class="mono" font-size="8.8" font-weight="600" letter-spacing="0.9" fill="#687085">3 DAILY GOALS · ZERO NOISE</text>
+
+  <!-- Mini Recessed Animated OLED Strip -->
+  <rect x="314" y="78" width="86" height="32" rx="7" fill="#080A0E" stroke="#232836" stroke-width="1"/>
+  
+    <g transform="translate(324, 91)">
+      <rect x="0"  y="1" width="16" height="8" rx="4" fill="#FF5C1A"/>
+      <rect x="21" y="1" width="16" height="8" rx="4" fill="#F4F5F7" class="d2"/>
+      <rect x="42" y="1" width="16" height="8" rx="4" fill="#2B3040"/>
+    </g>
+</svg>
