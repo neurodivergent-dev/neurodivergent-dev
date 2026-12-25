@@ -40,24 +40,122 @@ I specialize in building complex, autonomous systems:
 ### <img src="https://api.iconify.design/ph/device-mobile-duotone.svg?color=%23FF5C1A" width="26" /> Featured Production Apps (Google Play)
 
 #### Hardware-Styled Utilities & Offline Instruments
-*   **[Pocket Chord](https://play.google.com/store/apps/details?id=com.metaframe.pocketchord)** `12-String Chord Instrument` — Tactile 1985 hardware-styled 12-string chord & strumplate instrument with 1-bit pixel OLED, 15 pre-rendered acoustic/vocal/retro voices, 12 vintage rhythms with chord-following Auto-Bass, 2–8 bar Chord Loop, 5-mode Arp, LFO, 16 persistent cassettes, dual Putty/Night chassis, and 44.1kHz Stereo WAV export.
-*   **[Pocket Synthesizer](https://play.google.com/store/apps/details?id=com.metaframe.pocketsynth)** `Offline Polyphonic Synth` — Zero-internet OP-1 inspired pocket synthesizer with 1-bit OLED oscilloscope & spectrum analyzer, resonant LP/HP filter, drive saturation, room reverb, ADSR, LFO, stereo echo, step arpeggiator, 16 preset slots, and 44.1kHz stereo WAV export.
-*   **[Black Box](https://play.google.com/store/apps/details?id=com.metaframe.blackbox)** `Offline Notification Archive` — Zero-internet local notification black box that captures auto-cleared alerts, indexes searchable history, and protects privacy in an industrial OLED shell.
-*   **[UPS Control](https://play.google.com/store/apps/details?id=com.metaframe.upscore)** `Power Monitor & AI Telemetry` — Real-time UPS battery, AC voltage, and load monitor with outage alerts, event timeline, and 9-provider BYOK AI diagnostics.
-*   **[RetroDeck OS](https://play.google.com/store/apps/details?id=com.metaframe.retrodeck)** `Retro Console & Firmware OS` — 3310 firmware-inspired pocket console featuring arcade games, 9-provider OS-controlling AI, live AI SMS/Contacts, WAP 1.1 browser, SomaFM radio, and real-time piezo WAV synthesis.
-*   **[CyberDeck OS](https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck)** `AI Android Launcher` — Programmable Cyberpunk Android home replacement with live GLSL WebGL shaders, 30+ HUD widgets, on-device TSX widget studio, and 9-provider BYOK AI orchestration.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketchord">
+        <img src="images/apps/PocketChord.png" width="68" height="68" alt="Pocket Chord" /><br />
+        <strong>Pocket Chord</strong>
+      </a><br />
+      <sub>12-String Chord Instrument</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketsynth">
+        <img src="images/apps/PocketSynthizer.png" width="68" height="68" alt="Pocket Synthesizer" /><br />
+        <strong>Pocket Synthesizer</strong>
+      </a><br />
+      <sub>Offline Polyphonic Synth</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.blackbox">
+        <img src="images/apps/BlackBox.png" width="68" height="68" alt="Black Box" /><br />
+        <strong>Black Box</strong>
+      </a><br />
+      <sub>Offline Notification Archive</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.upscore">
+        <img src="images/apps/UPSControl.png" width="68" height="68" alt="UPS Control" /><br />
+        <strong>UPS Control</strong>
+      </a><br />
+      <sub>Power Monitor &amp; AI Telemetry</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.retrodeck">
+        <img src="images/apps/RetroDeck.png" width="68" height="68" alt="RetroDeck OS" /><br />
+        <strong>RetroDeck OS</strong>
+      </a><br />
+      <sub>Retro Console &amp; Firmware OS</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck">
+        <img src="images/apps/CyberDeck.png" width="68" height="68" alt="CyberDeck OS" /><br />
+        <strong>CyberDeck OS</strong>
+      </a><br />
+      <sub>AI Android Launcher</sub>
+    </td>
+  </tr>
+</table>
 
 #### AI Platforms, Productivity & Cognition
-*   **[Meta Box](https://play.google.com/store/apps/details?id=com.metaframe.metabox)** `AI App Builder` — On-device AI app and mini-game generator with a sandboxed mobile runtime environment.
-*   **[Neurodivergence](https://play.google.com/store/apps/details?id=com.metaframe.neurodivergence)** `Consciousness` — Cognitive reframing and adaptive AI companion built for unconventional thinkers.
-*   **[Mindhouse](https://play.google.com/store/apps/details?id=com.metaframe.mindhouse)** `AI Learning` — Adaptive AI study companion built for accelerated knowledge synthesis.
-*   **[Divergent AI](https://play.google.com/store/apps/details?id=com.metaframe.divergentai)** `Non-Linear Thinking` — Multi-perspective AI workspace built to break out of conventional thought patterns.
-*   **[FocusTabs](https://play.google.com/store/apps/details?id=com.melihcandemir.focustabs)** `Deep Focus` — Minimalist, high-performance target management tool designed for deep work.
-*   **[Mindbook Pro](https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook)** `Markdown & AI` — Cloud-synced Markdown workspace ([mindbook.space](https://mindbook.space)) with AI-native capture and organization.
-*   **[Mindbook Lite](https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook.free)** `Minimal Notes` — Lightweight, fast, distraction-free Markdown notes companion.
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.mindhouse">
+        <img src="images/apps/Mindhouse.png" width="68" height="68" alt="Mindhouse" /><br />
+        <strong>Mindhouse</strong>
+      </a><br />
+      <sub>AI Learning Coach</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.metabox">
+        <img src="images/apps/MetaBox.png" width="68" height="68" alt="Meta Box" /><br />
+        <strong>Meta Box</strong>
+      </a><br />
+      <sub>AI App Builder</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.neurodivergence">
+        <img src="images/apps/Neurodivergence.png" width="68" height="68" alt="Neurodivergence" /><br />
+        <strong>Neurodivergence</strong>
+      </a><br />
+      <sub>Consciousness</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaframe.divergentai">
+        <img src="images/apps/Divergentai.png" width="68" height="68" alt="Divergent AI" /><br />
+        <strong>Divergent AI</strong>
+      </a><br />
+      <sub>Non-Linear Thinking</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.focustabs">
+        <img src="images/apps/FocusTabs.png" width="68" height="68" alt="FocusTabs" /><br />
+        <strong>FocusTabs</strong>
+      </a><br />
+      <sub>Deep Focus</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook">
+        <img src="images/apps/MindbookPro.png" width="68" height="68" alt="Mindbook Pro" /><br />
+        <strong>Mindbook Pro</strong>
+      </a><br />
+      <sub>Markdown &amp; AI</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook.free">
+        <img src="images/apps/Mindbook-Lite.png" width="68" height="68" alt="Mindbook Lite" /><br />
+        <strong>Mindbook Lite</strong>
+      </a><br />
+      <sub>Minimal Notes</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://play.google.com/store/apps/dev?id=5145471264212833611">
+        <strong>All 13+ Apps →</strong>
+      </a><br />
+      <sub>Google Play Store</sub>
+    </td>
+  </tr>
+</table>
 
 ### <img src="https://api.iconify.design/ph/terminal-window-duotone.svg?color=%23FF5C1A" width="26" /> Open Source & Dev Tools
-*   **[RetroDeck OS](https://github.com/neurodivergent-dev/retrodeck-arcade)** — **Pocket Console & 17-app 3310 Firmware OS with real-time piezo WAV synthesis, 9-provider OS-controlling AI, Live AI SMS/Contacts, WAP 1.1 Browser, SomaFM Radio, 100 Themes, and an on-device Game Studio.**
+*   **[RetroDeck OS (Nokia 3310 Edition)](https://github.com/neurodivergent-dev/retrodeck-arcade)** — **Pocket Console & 17-app Nokia 3310 Firmware OS with real-time piezo WAV synthesis, 9-provider OS-controlling AI, Live AI SMS/Contacts, WAP 1.1 Browser, SomaFM Radio, 100 Themes, and an on-device Game Studio.**
 *   **[i18next-local-inference](https://github.com/neurodivergent-dev/i18next-local-inference)** — **Autonomous Application Translation Automation with Local Ollama Model Inferences.**
 
 ---
