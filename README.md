@@ -15,7 +15,9 @@
 
 <br /><br />
 
-<img src="images/studio-telemetry.svg" alt="MetaFrame Labs Studio Telemetry" width="100%" />
+<a href="https://www.metaframelabs.space/#pcUnit" title="Play Pocket Chord &amp; Pocket Synthesizer live in your browser">
+  <img src="images/op-synth-live.svg" alt="MetaFrame Labs MF-12 Animated Pocket Synthesizer — Click to Play Live" width="100%" />
+</a>
 
 </div>
 

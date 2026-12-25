@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" width="900" height="286" role="img" aria-label="MetaFrame Labs MF-12 Animated Pocket Synthesizer — Click to Play Live">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="286" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="55%" stop-color="#F0EDE5"/>
+      <stop offset="100%" stop-color="#E1DDD3"/>
+    </linearGradient>
+    <linearGradient id="oledGrad" x1="0" y1="22" x2="0" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="100%" stop-color="#151822"/>
+    </linearGradient>
+    <linearGradient id="wKey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E8E4DA"/>
+    </linearGradient>
+    <linearGradient id="bKey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#303442"/>
+      <stop offset="100%" stop-color="#161820"/>
+    </linearGradient>
+    <linearGradient id="activeKey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF7A3D"/>
+      <stop offset="100%" stop-color="#E64A08"/>
+    </linearGradient>
+    <clipPath id="oscClip">
+      <rect x="44" y="54" width="332" height="72" rx="6"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Mono', Consolas, ui-monospace, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+
+      /* Live LED pulse */
+      @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.28} }
+      .led { animation: pulse 1.6s ease-in-out infinite; }
+
+      /* Smooth periodic oscilloscope waves */
+      @keyframes waveA { from{transform:translateX(0)} to{transform:translateX(-80px)} }
+      @keyframes waveB { from{transform:translateX(0)} to{transform:translateX(-80px)} }
+      .wA { animation: waveA 1.6s linear infinite; }
+      .wB { animation: waveB 2.5s linear infinite; }
+
+      /* 8-band live spectrum analyzer */
+      @keyframes sp1 { 0%,100%{transform:scaleY(0.28)} 45%{transform:scaleY(0.92)} }
+      @keyframes sp2 { 0%,100%{transform:scaleY(0.75)} 50%{transform:scaleY(0.25)} }
+      @keyframes sp3 { 0%,100%{transform:scaleY(0.42)} 55%{transform:scaleY(1.00)} }
+      @keyframes sp4 { 0%,100%{transform:scaleY(0.88)} 40%{transform:scaleY(0.32)} }
+      @keyframes sp5 { 0%,100%{transform:scaleY(0.35)} 60%{transform:scaleY(0.84)} }
+      @keyframes sp6 { 0%,100%{transform:scaleY(0.68)} 50%{transform:scaleY(0.22)} }
+      @keyframes sp7 { 0%,100%{transform:scaleY(0.30)} 45%{transform:scaleY(0.78)} }
+      @keyframes sp8 { 0%,100%{transform:scaleY(0.55)} 50%{transform:scaleY(0.20)} }
+      .sp { transform-box: fill-box; transform-origin: bottom center; }
+      .s1{animation:sp1 0.9s ease-in-out infinite}
+      .s2{animation:sp2 0.75s ease-in-out infinite}
+      .s3{animation:sp3 1.05s ease-in-out infinite}
+      .s4{animation:sp4 0.85s ease-in-out infinite}
+      .s5{animation:sp5 1.15s ease-in-out infinite}
+      .s6{animation:sp6 0.95s ease-in-out infinite}
+      .s7{animation:sp7 0.8s ease-in-out infinite}
+      .s8{animation:sp8 1.0s ease-in-out infinite}
+
+      /* 4 Organic OP-1 Rotary Encoder Knob Modulations */
+      @keyframes k1 { 0%,100%{transform:rotate(-48deg)} 50%{transform:rotate(52deg)} }
+      @keyframes k2 { 0%,100%{transform:rotate(36deg)}  50%{transform:rotate(-58deg)} }
+      @keyframes k3 { 0%,100%{transform:rotate(-24deg)} 50%{transform:rotate(64deg)} }
+      @keyframes k4 { 0%,100%{transform:rotate(54deg)}  50%{transform:rotate(-32deg)} }
+      .knob { transform-box: fill-box; transform-origin: center; }
+      .k1{animation:k1 5.2s ease-in-out infinite}
+      .k2{animation:k2 6.4s ease-in-out infinite}
+      .k3{animation:k3 4.8s ease-in-out infinite}
+      .k4{animation:k4 5.8s ease-in-out infinite}
+
+      /* 8-step scanning sequencer playhead */
+      @keyframes stepScan {
+        0%,11%   { transform: translateX(0px); }
+        12.5%,23.5% { transform: translateX(30px); }
+        25%,36%  { transform: translateX(60px); }
+        37.5%,48.5% { transform: translateX(90px); }
+        50%,61%  { transform: translateX(120px); }
+        62.5%,73.5% { transform: translateX(150px); }
+        75%,86%  { transform: translateX(180px); }
+        87.5%,98.5% { transform: translateX(210px); }
+        100%     { transform: translateX(0px); }
+      }
+      .playhead { animation: stepScan 3.2s linear infinite; }
+
+      /* Live Arpeggio Piano Key Glow (4-step musical Cmaj7 cycle: C -> E -> G -> B) */
+      @keyframes arp1 { 0%,22%{opacity:1} 25%,100%{opacity:0} }
+      @keyframes arp2 { 0%,24%{opacity:0} 25%,47%{opacity:1} 50%,100%{opacity:0} }
+      @keyframes arp3 { 0%,49%{opacity:0} 50%,72%{opacity:1} 75%,100%{opacity:0} }
+      @keyframes arp4 { 0%,74%{opacity:0} 75%,97%{opacity:1} 100%{opacity:0} }
+      .a1{animation:arp1 3.2s linear infinite}
+      .a2{animation:arp2 3.2s linear infinite}
+      .a3{animation:arp3 3.2s linear infinite}
+      .a4{animation:arp4 3.2s linear infinite}
+    </style>
+  </defs>
+
+  <!-- Sculpted Warm Matte Ceramic Synthesizer Chassis -->
+  <rect x="2" y="2" width="896" height="282" rx="22" fill="url(#bodyGrad)" stroke="#C8C3B7" stroke-width="1.8"/>
+  <rect x="4" y="4" width="892" height="278" rx="20" fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="1.4"/>
+
+  <!-- 4 Machined Corner Screws -->
+  <g opacity="0.65">
+    <circle cx="18" cy="18" r="4.5" fill="#CFCAC0" stroke="#9B968B" stroke-width="1"/>
+    <circle cx="882" cy="18" r="4.5" fill="#CFCAC0" stroke="#9B968B" stroke-width="1"/>
+    <circle cx="18" cy="268" r="4.5" fill="#CFCAC0" stroke="#9B968B" stroke-width="1"/>
+    <circle cx="882" cy="268" r="4.5" fill="#CFCAC0" stroke="#9B968B" stroke-width="1"/>
+  </g>
+
+  <!-- TOP HARDWARE HEADER BAR -->
+  <g transform="translate(36, 16)">
+    <circle cx="6" cy="8" r="4.5" fill="#FF5C1A" class="led"/>
+    <text x="18" y="12" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#141518">MF-12 // POCKET SYNTHESIZER</text>
+    <text x="242" y="12" class="mono" font-size="10" font-weight="600" letter-spacing="1.1" fill="#787C88">LOCAL-FIRST DSP · 44.1KHZ</text>
+
+    <!-- Click-to-Play Interactive Badge on Right -->
+    <g transform="translate(622, -2)">
+      <rect x="0" y="0" width="206" height="22" rx="11" fill="#141518"/>
+      <circle cx="14" cy="11" r="3.5" fill="#FF5C1A" class="led"/>
+      <text x="25" y="14.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#FAF9F5">PLAY LIVE IN BROWSER ▶</text>
+    </g>
+  </g>
+
+  <!-- LEFT: RECESSED 1-BIT OLED OSCILLOSCOPE + SPECTRUM + SEQUENCER -->
+  <rect x="34" y="42" width="516" height="122" rx="14" fill="#C7C2B6" stroke="#B6B1A4" stroke-width="1.2"/>
+  <rect x="37" y="45" width="510" height="116" rx="11" fill="url(#oledGrad)"/>
+
+  <!-- OLED Top Telemetry Row -->
+  <text x="50" y="61" class="mono" font-size="9" font-weight="700" letter-spacing="1.3" fill="#FF5C1A">● ARP: CMAJ7</text>
+  <text x="160" y="61" class="mono" font-size="9" font-weight="600" letter-spacing="1.1" fill="#6E758A">120 BPM · LP FILTER</text>
+  <text x="412" y="61" class="mono" font-size="9" font-weight="700" letter-spacing="1.1" fill="#6E758A">SPECTRUM</text>
+
+  <!-- Oscilloscope Grid -->
+  <g stroke="#1E2330" stroke-width="1">
+    <line x1="44" y1="92" x2="376" y2="92"/>
+    <line x1="110" y1="68" x2="110" y2="122" stroke-dasharray="2 4"/>
+    <line x1="176" y1="68" x2="176" y2="122" stroke-dasharray="2 4"/>
+    <line x1="242" y1="68" x2="242" y2="122" stroke-dasharray="2 4"/>
+    <line x1="308" y1="68" x2="308" y2="122" stroke-dasharray="2 4"/>
+  </g>
+
+  <!-- Dual-Layer Animated Oscilloscope Waves -->
+  <g clip-path="url(#oscClip)">
+    <g class="wB">
+      <path d="M36 92 Q56 72,76 92 T116 92 T156 92 T196 92 T236 92 T276 92 T316 92 T356 92 T396 92 T436 92 T476 92"
+            fill="none" stroke="#FF5C1A" stroke-width="1.8" opacity="0.65"/>
+    </g>
+    <g class="wA">
+      <path d="M36 92 Q56 62,76 92 T116 92 T156 92 T196 92 T236 92 T276 92 T316 92 T356 92 T396 92 T436 92 T476 92"
+            fill="none" stroke="#F6F7F9" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Vertical OLED Divider -->
+  <line x1="392" y1="54" x2="392" y2="148" stroke="#222736" stroke-width="1.2"/>
+
+  <!-- 8-Band Animated Spectrum Analyzer -->
+  <g transform="translate(408, 72)">
+    <rect x="0"   y="4" width="11" height="54" rx="2.5" fill="#FF5C1A" class="sp s1"/>
+    <rect x="16"  y="4" width="11" height="54" rx="2.5" fill="#F6F7F9" class="sp s2"/>
+    <rect x="32"  y="4" width="11" height="54" rx="2.5" fill="#FF5C1A" class="sp s3"/>
+    <rect x="48"  y="4" width="11" height="54" rx="2.5" fill="#F6F7F9" class="sp s4"/>
+    <rect x="64"  y="4" width="11" height="54" rx="2.5" fill="#FF5C1A" class="sp s5"/>
+    <rect x="80"  y="4" width="11" height="54" rx="2.5" fill="#F6F7F9" class="sp s6"/>
+    <rect x="96"  y="4" width="11" height="54" rx="2.5" fill="#8C93A6" class="sp s7"/>
+    <rect x="112" y="4" width="11" height="54" rx="2.5" fill="#687085" class="sp s8"/>
+  </g>
+
+  <!-- 8-Step Scanning Sequencer Strip Inside OLED Bottom -->
+  <g transform="translate(50, 138)">
+    <rect x="0"   y="0" width="22" height="8" rx="4" fill="#232836"/>
+    <rect x="30"  y="0" width="22" height="8" rx="4" fill="#232836"/>
+    <rect x="60"  y="0" width="22" height="8" rx="4" fill="#232836"/>
+    <rect x="90"  y="0" width="22" height="8" rx="4" fill="#232836"/>
+    <rect x="120" y="0" width="22" height="8" rx="4" fill="#232836"/>
+    <rect x="150" y="0" width="22" height="8" rx="4" fill="#232836"/>
+    <rect x="180" y="0" width="22" height="8" rx="4" fill="#232836"/>
+    <rect x="210" y="0" width="22" height="8" rx="4" fill="#232836"/>
+    <!-- Animated scanning playhead -->
+    <rect x="0" y="0" width="22" height="8" rx="4" fill="#FF5C1A" class="playhead"/>
+    <text x="248" y="7.5" class="mono" font-size="8.5" font-weight="700" letter-spacing="1" fill="#6E758A">STEP SEQ // 8</text>
+  </g>
+
+  <!-- RIGHT: 4 OP-1 ANIMATED ROTARY ENCODER KNOBS -->
+  <g transform="translate(574, 48)">
+    <!-- Knob 1: Blue (Cutoff) -->
+    <g transform="translate(36, 36)">
+      <circle cx="0" cy="0" r="32" fill="#D5D0C5"/>
+      <g class="knob k1">
+        <circle cx="0" cy="0" r="27" fill="#3B6EA8" stroke="#284F7D" stroke-width="2"/>
+        <line x1="0" y1="-22" x2="0" y2="-8" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+      </g>
+      <text x="0" y="48" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" letter-spacing="1" fill="#5D616E">CUTOFF</text>
+    </g>
+
+    <!-- Knob 2: Sage Green (Resonance) -->
+    <g transform="translate(114, 36)">
+      <circle cx="0" cy="0" r="32" fill="#D5D0C5"/>
+      <g class="knob k2">
+        <circle cx="0" cy="0" r="27" fill="#2F8C68" stroke="#20664B" stroke-width="2"/>
+        <line x1="0" y1="-22" x2="0" y2="-8" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+      </g>
+      <text x="0" y="48" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" letter-spacing="1" fill="#5D616E">RESO</text>
+    </g>
+
+    <!-- Knob 3: Warm Ceramic Ivory (LFO) -->
+    <g transform="translate(192, 36)">
+      <circle cx="0" cy="0" r="32" fill="#D5D0C5"/>
+      <g class="knob k3">
+        <circle cx="0" cy="0" r="27" fill="#FAF9F5" stroke="#BDB8AC" stroke-width="2"/>
+        <line x1="0" y1="-22" x2="0" y2="-8" stroke="#181A20" stroke-width="3.2" stroke-linecap="round"/>
+      </g>
+      <text x="0" y="48" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" letter-spacing="1" fill="#5D616E">LFO</text>
+    </g>
+
+    <!-- Knob 4: Safety Orange (Drive) -->
+    <g transform="translate(270, 36)">
+      <circle cx="0" cy="0" r="32" fill="#D5D0C5"/>
+      <g class="knob k4">
+        <circle cx="0" cy="0" r="27" fill="#FF5C1A" stroke="#C93E04" stroke-width="2"/>
+        <line x1="0" y1="-22" x2="0" y2="-8" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+      </g>
+      <text x="0" y="48" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" letter-spacing="1" fill="#5D616E">DRIVE</text>
+    </g>
+  </g>
+
+  <!-- BOTTOM: 14-KEY TACTILE KEYBOARD WITH LIVE ANIMATED ARPEGGIO -->
+  <g transform="translate(34, 178)">
+    <!-- Recessed keyboard tray -->
+    <rect x="0" y="0" width="832" height="86" rx="12" fill="#181A22" stroke="#C5C0B4" stroke-width="1.5"/>
+
+    <!-- 14 White Ceramic Keys -->
+    <g transform="translate(8, 7)">
+      <!-- Key 0 (C) -->
+      <rect x="0"   y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <rect x="0"   y="0" width="54" height="72" rx="7" fill="url(#activeKey)" class="a1"/>
+      <!-- Key 1 (D) -->
+      <rect x="58"  y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <!-- Key 2 (E) -->
+      <rect x="116" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <rect x="116" y="0" width="54" height="72" rx="7" fill="url(#activeKey)" class="a2"/>
+      <!-- Key 3 (F) -->
+      <rect x="174" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <!-- Key 4 (G) -->
+      <rect x="232" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <rect x="232" y="0" width="54" height="72" rx="7" fill="url(#activeKey)" class="a3"/>
+      <!-- Key 5 (A) -->
+      <rect x="290" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <!-- Key 6 (B) -->
+      <rect x="348" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <rect x="348" y="0" width="54" height="72" rx="7" fill="url(#activeKey)" class="a4"/>
+      <!-- Key 7 (C2) -->
+      <rect x="406" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <rect x="406" y="0" width="54" height="72" rx="7" fill="url(#activeKey)" class="a1"/>
+      <!-- Key 8 (D2) -->
+      <rect x="464" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <!-- Key 9 (E2) -->
+      <rect x="522" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <rect x="522" y="0" width="54" height="72" rx="7" fill="url(#activeKey)" class="a2"/>
+      <!-- Key 10 (F2) -->
+      <rect x="580" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <!-- Key 11 (G2) -->
+      <rect x="638" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <rect x="638" y="0" width="54" height="72" rx="7" fill="url(#activeKey)" class="a3"/>
+      <!-- Key 12 (A2) -->
+      <rect x="696" y="0" width="54" height="72" rx="7" fill="url(#wKey)"/>
+      <!-- Key 13 (B2) -->
+      <rect x="754" y="0" width="58" height="72" rx="7" fill="url(#wKey)"/>
+      <rect x="754" y="0" width="58" height="72" rx="7" fill="url(#activeKey)" class="a4"/>
+
+      <!-- 10 Black Sharp Keys -->
+      <rect x="38"  y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+      <rect x="96"  y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+      <rect x="212" y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+      <rect x="270" y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+      <rect x="328" y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+
+      <rect x="444" y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+      <rect x="502" y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+      <rect x="618" y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+      <rect x="676" y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+      <rect x="734" y="0" width="34" height="42" rx="5" fill="url(#bKey)"/>
+    </g>
+  </g>
+</svg>
