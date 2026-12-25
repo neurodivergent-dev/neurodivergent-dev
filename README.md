@@ -37,52 +37,54 @@ I specialize in building complex, autonomous systems:
 
 ---
 
-### <img src="https://api.iconify.design/ph/device-mobile-duotone.svg?color=%23FF5C1A" width="26" /> Featured Production Apps (Google Play)
+<div align="center">
 
-#### Hardware-Styled Utilities & Offline Instruments
+### <img src="https://api.iconify.design/ph/device-mobile-duotone.svg?color=%23FF5C1A" width="24" /> Featured Production Apps (Google Play)
+
+<sub><strong>HARDWARE-STYLED UTILITIES &amp; OFFLINE INSTRUMENTS</strong></sub>
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="210">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketchord">
-        <img src="images/apps/PocketChord.png" width="68" height="68" alt="Pocket Chord" /><br />
+        <img src="images/apps/PocketChord.png" width="76" height="76" alt="Pocket Chord" /><br />
         <strong>Pocket Chord</strong>
       </a><br />
       <sub>12-String Chord Instrument</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="210">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketsynth">
-        <img src="images/apps/PocketSynthizer.png" width="68" height="68" alt="Pocket Synthesizer" /><br />
+        <img src="images/apps/PocketSynthizer.png" width="76" height="76" alt="Pocket Synthesizer" /><br />
         <strong>Pocket Synthesizer</strong>
       </a><br />
       <sub>Offline Polyphonic Synth</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="210">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.blackbox">
-        <img src="images/apps/BlackBox.png" width="68" height="68" alt="Black Box" /><br />
+        <img src="images/apps/BlackBox.png" width="76" height="76" alt="Black Box" /><br />
         <strong>Black Box</strong>
       </a><br />
       <sub>Offline Notification Archive</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="210">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.upscore">
-        <img src="images/apps/UPSControl.png" width="68" height="68" alt="UPS Control" /><br />
+        <img src="images/apps/UPSControl.png" width="76" height="76" alt="UPS Control" /><br />
         <strong>UPS Control</strong>
       </a><br />
       <sub>Power Monitor &amp; AI Telemetry</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="210">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.retrodeck">
-        <img src="images/apps/RetroDeck.png" width="68" height="68" alt="RetroDeck OS" /><br />
+        <img src="images/apps/RetroDeck.png" width="76" height="76" alt="RetroDeck OS" /><br />
         <strong>RetroDeck OS</strong>
       </a><br />
       <sub>Retro Console &amp; Firmware OS</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="210">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck">
-        <img src="images/apps/CyberDeck.png" width="68" height="68" alt="CyberDeck OS" /><br />
+        <img src="images/apps/CyberDeck.png" width="76" height="76" alt="CyberDeck OS" /><br />
         <strong>CyberDeck OS</strong>
       </a><br />
       <sub>AI Android Launcher</sub>
@@ -90,62 +92,64 @@ I specialize in building complex, autonomous systems:
   </tr>
 </table>
 
-#### AI Platforms, Productivity & Cognition
+<br />
+
+<sub><strong>AI PLATFORMS, PRODUCTIVITY &amp; COGNITION</strong></sub>
 
 <table>
   <tr>
-    <td align="center" width="25%">
+    <td align="center" width="170">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.mindhouse">
-        <img src="images/apps/Mindhouse.png" width="68" height="68" alt="Mindhouse" /><br />
+        <img src="images/apps/Mindhouse.png" width="76" height="76" alt="Mindhouse" /><br />
         <strong>Mindhouse</strong>
       </a><br />
       <sub>AI Learning Coach</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="170">
+      <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.focustabs">
+        <img src="images/apps/FocusTabs.png" width="76" height="76" alt="FocusTabs" /><br />
+        <strong>FocusTabs</strong>
+      </a><br />
+      <sub>3-Step Deep Focus</sub>
+    </td>
+    <td align="center" width="170">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.metabox">
-        <img src="images/apps/MetaBox.png" width="68" height="68" alt="Meta Box" /><br />
+        <img src="images/apps/MetaBox.png" width="76" height="76" alt="Meta Box" /><br />
         <strong>Meta Box</strong>
       </a><br />
       <sub>AI App Builder</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="170">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.neurodivergence">
-        <img src="images/apps/Neurodivergence.png" width="68" height="68" alt="Neurodivergence" /><br />
+        <img src="images/apps/Neurodivergence.png" width="76" height="76" alt="Neurodivergence" /><br />
         <strong>Neurodivergence</strong>
       </a><br />
       <sub>Consciousness</sub>
     </td>
-    <td align="center" width="25%">
+  </tr>
+  <tr>
+    <td align="center" width="170">
       <a href="https://play.google.com/store/apps/details?id=com.metaframe.divergentai">
-        <img src="images/apps/Divergentai.png" width="68" height="68" alt="Divergent AI" /><br />
+        <img src="images/apps/Divergentai.png" width="76" height="76" alt="Divergent AI" /><br />
         <strong>Divergent AI</strong>
       </a><br />
       <sub>Non-Linear Thinking</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.focustabs">
-        <img src="images/apps/FocusTabs.png" width="68" height="68" alt="FocusTabs" /><br />
-        <strong>FocusTabs</strong>
-      </a><br />
-      <sub>Deep Focus</sub>
-    </td>
-    <td align="center" width="25%">
+    <td align="center" width="170">
       <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook">
-        <img src="images/apps/MindbookPro.png" width="68" height="68" alt="Mindbook Pro" /><br />
+        <img src="images/apps/MindbookPro.png" width="76" height="76" alt="Mindbook Pro" /><br />
         <strong>Mindbook Pro</strong>
       </a><br />
       <sub>Markdown &amp; AI</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="170">
       <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook.free">
-        <img src="images/apps/Mindbook-Lite.png" width="68" height="68" alt="Mindbook Lite" /><br />
+        <img src="images/apps/Mindbook-Lite.png" width="76" height="76" alt="Mindbook Lite" /><br />
         <strong>Mindbook Lite</strong>
       </a><br />
       <sub>Minimal Notes</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="170">
       <a href="https://play.google.com/store/apps/dev?id=5145471264212833611">
         <strong>All 13+ Apps →</strong>
       </a><br />
@@ -153,6 +157,8 @@ I specialize in building complex, autonomous systems:
     </td>
   </tr>
 </table>
+
+</div>
 
 ### <img src="https://api.iconify.design/ph/terminal-window-duotone.svg?color=%23FF5C1A" width="26" /> Open Source & Dev Tools
 *   **[RetroDeck OS (Nokia 3310 Edition)](https://github.com/neurodivergent-dev/retrodeck-arcade)** — **Pocket Console & 17-app Nokia 3310 Firmware OS with real-time piezo WAV synthesis, 9-provider OS-controlling AI, Live AI SMS/Contacts, WAP 1.1 Browser, SomaFM Radio, 100 Themes, and an on-device Game Studio.**
