@@ -137,3 +137,9 @@ I specialize in building complex, autonomous systems:
 <p align="center">
   <em>"I use AI-assisted, agentic workflows to move fast and ship real products."</em>
 </p>
+
+<div align="center">
+  <a href="https://www.metaframelabs.space">
+    <img src="images/tape-footer.svg" alt="Shipped End-to-End — MetaFrame Labs" width="100%" />
+  </a>
+</div>
