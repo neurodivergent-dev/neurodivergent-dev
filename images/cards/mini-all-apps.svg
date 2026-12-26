@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 114" width="212" height="114" role="img" aria-label="Explore All 13+ Apps on Google Play">
+  <defs>
+    <linearGradient id="ab" x1="0" y1="0" x2="0" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1F28"/>
+      <stop offset="100%" stop-color="#0F1117"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Mono', Consolas, ui-monospace, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="210" height="112" rx="15" fill="url(#ab)" stroke="#2E3342" stroke-width="1.4"/>
+  <circle cx="24" cy="24" r="4.5" fill="#FF5C1A"/>
+  <text x="194" y="28" text-anchor="end" class="mono" font-size="8.5" font-weight="700" letter-spacing="1" fill="#7D8394">STORE</text>
+  <text x="16" y="82" class="sans" font-size="16" font-weight="700" fill="#FAF9F5">All 13+ Apps →</text>
+  <text x="16" y="99" class="mono" font-size="9" font-weight="600" letter-spacing="0.6" fill="#FF5C1A">GOOGLE PLAY STORE</text>
+</svg>

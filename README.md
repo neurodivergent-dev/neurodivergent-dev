@@ -57,74 +57,24 @@ I specialize in building complex, autonomous systems:
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.blackbox"><img src="images/cards/mf-11-black-box.svg" width="49%" alt="Black Box MF-11" /></a>
   <br />
   <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.focustabs"><img src="images/cards/ft-01-focustabs.svg" width="49%" alt="FocusTabs FT-01" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.upscore"><img src="images/cards/up-01-ups-control.svg" width="49%" alt="UPS Control UP-01" /></a>
 </p>
 
 <br />
 
 <sub><strong>MORE FROM METAFRAME LABS</strong></sub>
 
-<table>
-  <tr>
-    <td align="center" width="160">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.upscore">
-        <img src="images/apps/UPSControl.png" width="58" height="58" alt="UPS Control" /><br />
-        <strong>UPS Control</strong>
-      </a><br />
-      <sub>Power Telemetry</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.retrodeck">
-        <img src="images/apps/RetroDeck.png" width="58" height="58" alt="RetroDeck OS" /><br />
-        <strong>RetroDeck OS</strong>
-      </a><br />
-      <sub>Retro Firmware OS</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck">
-        <img src="images/apps/CyberDeck.png" width="58" height="58" alt="CyberDeck OS" /><br />
-        <strong>CyberDeck OS</strong>
-      </a><br />
-      <sub>AI Launcher</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.metabox">
-        <img src="images/apps/MetaBox.png" width="58" height="58" alt="Meta Box" /><br />
-        <strong>Meta Box</strong>
-      </a><br />
-      <sub>AI App Builder</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="160">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.neurodivergence">
-        <img src="images/apps/Neurodivergence.png" width="58" height="58" alt="Neurodivergence" /><br />
-        <strong>Neurodivergence</strong>
-      </a><br />
-      <sub>Consciousness</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://play.google.com/store/apps/details?id=com.metaframe.divergentai">
-        <img src="images/apps/Divergentai.png" width="58" height="58" alt="Divergent AI" /><br />
-        <strong>Divergent AI</strong>
-      </a><br />
-      <sub>Non-Linear AI</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook">
-        <img src="images/apps/MindbookPro.png" width="58" height="58" alt="Mindbook Pro" /><br />
-        <strong>Mindbook Pro</strong>
-      </a><br />
-      <sub>Markdown &amp; AI</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook.free">
-        <img src="images/apps/Mindbook-Lite.png" width="58" height="58" alt="Mindbook Lite" /><br />
-        <strong>Mindbook Lite</strong>
-      </a><br />
-      <sub>Minimal Notes</sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.retrodeck"><img src="images/cards/mini-retrodeck.svg" width="24%" alt="RetroDeck OS" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck"><img src="images/cards/mini-cyberdeck.svg" width="24%" alt="CyberDeck OS" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.metabox"><img src="images/cards/mini-metabox.svg" width="24%" alt="Meta Box" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.neurodivergence"><img src="images/cards/mini-neurodivergence.svg" width="24%" alt="Neurodivergence" /></a>
+  <br />
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.divergentai"><img src="images/cards/mini-divergentai.svg" width="24%" alt="Divergent AI" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook"><img src="images/cards/mini-mindbook-pro.svg" width="24%" alt="Mindbook Pro" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook.free"><img src="images/cards/mini-mindbook-lite.svg" width="24%" alt="Mindbook Lite" /></a>
+  <a href="https://play.google.com/store/apps/dev?id=5145471264212833611"><img src="images/cards/mini-all-apps.svg" width="24%" alt="All 13+ Apps on Google Play" /></a>
+</p>
 
 </div>
 
