@@ -53,7 +53,7 @@ I specialize in building complex, autonomous systems:
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.blackbox"><img src="images/cards/mf-11-black-box.svg?v=2" width="49%" alt="Black Box MF-11" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketsynth"><img src="images/cards/mf-12-pocket-synth.svg" width="49%" alt="Pocket Synthesizer MF-12" /></a>
   <br />
-  <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketchord"><img src="images/cards/mf-13-pocket-chord.svg" width="49%" alt="Pocket Chord MF-13" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketchord"><img src="images/cards/mf-13-pocket-chord.svg?v=2" width="49%" alt="Pocket Chord MF-13" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.retrodeck"><img src="images/cards/mf-08-retrodeck.svg" width="49%" alt="RetroDeck OS MF-08" /></a>
   <br />
   <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.focustabs"><img src="images/cards/ft-01-focustabs.svg" width="49%" alt="FocusTabs FT-01" /></a>
