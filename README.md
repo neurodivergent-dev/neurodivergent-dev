@@ -67,7 +67,7 @@ I specialize in building complex, autonomous systems:
 <p>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.mindhouse"><img src="images/cards/mini-mindhouse.svg" width="24%" alt="Mindhouse" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.neurodivergence"><img src="images/cards/mini-neurodivergence.svg?v=2" width="24%" alt="Neurodivergence" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck"><img src="images/cards/mini-cyberdeck.svg" width="24%" alt="CyberDeck OS" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck"><img src="images/cards/mini-cyberdeck.svg?v=2" width="24%" alt="CyberDeck OS" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.metabox"><img src="images/cards/mini-metabox.svg?v=2" width="24%" alt="Meta Box" /></a>
   <br />
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.divergentai"><img src="images/cards/mini-divergentai.svg?v=2" width="24%" alt="Divergent AI" /></a>
