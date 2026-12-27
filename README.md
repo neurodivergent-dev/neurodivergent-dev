@@ -54,7 +54,7 @@ I specialize in building complex, autonomous systems:
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketsynth"><img src="images/cards/mf-12-pocket-synth.svg" width="49%" alt="Pocket Synthesizer MF-12" /></a>
   <br />
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketchord"><img src="images/cards/mf-13-pocket-chord.svg" width="49%" alt="Pocket Chord MF-13" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.metaframe.mindhouse"><img src="images/cards/mh-01-mindhouse.svg" width="49%" alt="Mindhouse MH-01" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.retrodeck"><img src="images/cards/mf-08-retrodeck.svg" width="49%" alt="RetroDeck OS MF-08" /></a>
   <br />
   <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.focustabs"><img src="images/cards/ft-01-focustabs.svg" width="49%" alt="FocusTabs FT-01" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.upscore"><img src="images/cards/up-01-ups-control.svg" width="49%" alt="UPS Control UP-01" /></a>
@@ -65,7 +65,7 @@ I specialize in building complex, autonomous systems:
 <sub><strong>MORE FROM METAFRAME LABS</strong></sub>
 
 <p>
-  <a href="https://play.google.com/store/apps/details?id=com.metaframe.retrodeck"><img src="images/cards/mini-retrodeck.svg?v=2" width="24%" alt="RetroDeck OS" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.mindhouse"><img src="images/cards/mini-mindhouse.svg" width="24%" alt="Mindhouse" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck"><img src="images/cards/mini-cyberdeck.svg" width="24%" alt="CyberDeck OS" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.metabox"><img src="images/cards/mini-metabox.svg" width="24%" alt="Meta Box" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.neurodivergence"><img src="images/cards/mini-neurodivergence.svg" width="24%" alt="Neurodivergence" /></a>
