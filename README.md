@@ -70,7 +70,7 @@ I specialize in building complex, autonomous systems:
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.cyberdeck"><img src="images/cards/mini-cyberdeck.svg?v=2" width="24%" alt="CyberDeck OS" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.metabox"><img src="images/cards/mini-metabox.svg?v=2" width="24%" alt="Meta Box" /></a>
   <br />
-  <a href="https://play.google.com/store/apps/details?id=com.metaframe.divergentai"><img src="images/cards/mini-divergentai.svg?v=2" width="24%" alt="Divergent AI" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.divergentai"><img src="images/cards/mini-divergentai.svg?v=3" width="24%" alt="Divergent AI" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook"><img src="images/cards/mini-mindbook-pro.svg?v=2" width="24%" alt="Mindbook Pro" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.melihcandemir.mindbook.free"><img src="images/cards/mini-mindbook-lite.svg" width="24%" alt="Mindbook Lite" /></a>
   <a href="https://play.google.com/store/apps/dev?id=5145471264212833611"><img src="images/cards/mini-all-apps.svg" width="24%" alt="All 13+ Apps on Google Play" /></a>
