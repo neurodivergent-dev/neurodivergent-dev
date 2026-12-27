@@ -50,7 +50,7 @@ I specialize in building complex, autonomous systems:
 <sub><strong>FLAGSHIP HARDWARE &amp; AI CARTRIDGES</strong></sub>
 
 <p>
-  <a href="https://play.google.com/store/apps/details?id=com.metaframe.blackbox"><img src="images/cards/mf-11-black-box.svg" width="49%" alt="Black Box MF-11" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.metaframe.blackbox"><img src="images/cards/mf-11-black-box.svg?v=2" width="49%" alt="Black Box MF-11" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketsynth"><img src="images/cards/mf-12-pocket-synth.svg" width="49%" alt="Pocket Synthesizer MF-12" /></a>
   <br />
   <a href="https://play.google.com/store/apps/details?id=com.metaframe.pocketchord"><img src="images/cards/mf-13-pocket-chord.svg" width="49%" alt="Pocket Chord MF-13" /></a>
