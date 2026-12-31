@@ -1,4 +1,4 @@
-![Melih Can Demir - MetaFrame Labs Banner](images/metaframe-labs-banner.png)
+![Melih Can Demir - MetaFrame Labs Banner](images/metaframe-labs-banner.png?v=2)
 
 <p align="center">
   Building hardware-inspired, offline-first utilities and intelligent AI-native applications at <strong>MetaFrame Labs</strong>.
